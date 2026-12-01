@@ -19,43 +19,42 @@ API для магазина продуктов, реализованное на 
    cd store_project
 
 
-
 2. **Создайте и активируйте виртуальное окружение:**
 
-```bash
-python -m venv venv
-# Для Windows:
-venv\Scripts\activate
-# Для Mac/Linux:
-source venv/bin/activate
+   ```bash
+   python -m venv venv
+   # Для Windows:
+   venv\Scripts\activate
+   # Для Mac/Linux:
+   source venv/bin/activate
 
-3.**Установите необходимые зависимости:**
+3. **Установите необходимые зависимости:**
 
-```bash
-pip install -r requirements.txt
-(Если файла requirements.txt нет, установите вручную: pip install django djangorestframework drf-spectacular Pillow)
+   ```bash
+   pip install -r requirements.txt
+   (Если файла requirements.txt нет, установите вручную: pip install django djangorestframework drf-spectacular Pillow)
 
 4. **Примените миграции для создания структуры базы данных:**
 
-```bash
-python manage.py makemigrations
-python manage.py migrate
+   ```bash
+   python manage.py makemigrations
+   python manage.py migrate
 
 5. **Загрузите тестовые данные (фикстуры):**
 
-```bash
-python manage.py loaddata initial_data
-(Убедитесь, что файл store/fixtures/initial_data.json существует)
+   ```bash
+   python manage.py loaddata initial_data
+   (Убедитесь, что файл store/fixtures/initial_data.json существует)
 
 6. **Создайте суперпользователя для доступа в админку:**
 
-```bash
-python manage.py createsuperuser
+   ```bash
+   python manage.py createsuperuser
 
 7. **Запустите локальный сервер разработки:**
 
-```bash
-python manage.py runserver
+   ```bash
+   python manage.py runserver
 
 8. **🔗 Ссылки после запуска**
 Админка: http://127.0.0.1:8000/admin/
@@ -63,6 +62,7 @@ python manage.py runserver
 Swagger (Документация API): http://127.0.0.1:8000/api/docs/
 
 9. **🔑 Как тестировать API (Авторизация)**
+    
 Отправьте POST запрос на /api-token-auth/, передав логин и пароль (например, от созданного суперпользователя).
 
 Скопируйте полученный токен.
@@ -73,14 +73,8 @@ Swagger (Документация API): http://127.0.0.1:8000/api/docs/
 
 Нажмите Authorize. Теперь вам доступны методы корзины.
 
-10. **🧪 Запуск автотестов**
 
-Для проверки работоспособности (GET и POST запросы) выполните в терминале:
-
-```bash
-python manage.py test
-
-11. **📂 Основные эндпоинты (кратко)**
+10. **📂 Основные эндпоинты (кратко)**
 
 GET /api/categories/ — список категорий с подкатегориями.
 
@@ -93,3 +87,10 @@ POST /api/cart/items/ — добавить/изменить товар (нуже
 DELETE /api/cart/items/{product_id}/ — удалить товар (нужен токен).
 
 DELETE /api/cart/clear/ — очистить корзину (нужен токен).
+
+11. **🧪 Запуск автотестов**
+
+Для проверки работоспособности (GET и POST запросы) выполните в терминале:
+
+   ```bash
+   python manage.py test
