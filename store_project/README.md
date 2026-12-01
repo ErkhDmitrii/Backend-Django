@@ -19,42 +19,41 @@ API для магазина продуктов, реализованное на 
    cd store_project
 
 
-
 2. **Создайте и активируйте виртуальное окружение:**
 
-```bash
+   ```bash
 python -m venv venv
 # Для Windows:
 venv\Scripts\activate
 # Для Mac/Linux:
 source venv/bin/activate
 
-3.**Установите необходимые зависимости:**
+3. **Установите необходимые зависимости:**
 
-```bash
+   ```bash
 pip install -r requirements.txt
 (Если файла requirements.txt нет, установите вручную: pip install django djangorestframework drf-spectacular Pillow)
 
 4. **Примените миграции для создания структуры базы данных:**
 
-```bash
+   ```bash
 python manage.py makemigrations
 python manage.py migrate
 
 5. **Загрузите тестовые данные (фикстуры):**
 
-```bash
+   ```bash
 python manage.py loaddata initial_data
 (Убедитесь, что файл store/fixtures/initial_data.json существует)
 
 6. **Создайте суперпользователя для доступа в админку:**
 
-```bash
+   ```bash
 python manage.py createsuperuser
 
 7. **Запустите локальный сервер разработки:**
 
-```bash
+   ```bash
 python manage.py runserver
 
 8. **🔗 Ссылки после запуска**
@@ -77,7 +76,7 @@ Swagger (Документация API): http://127.0.0.1:8000/api/docs/
 
 Для проверки работоспособности (GET и POST запросы) выполните в терминале:
 
-```bash
+    ```bash
 python manage.py test
 
 11. **📂 Основные эндпоинты (кратко)**
